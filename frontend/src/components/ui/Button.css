@@ -1,0 +1,23 @@
+.custom-btn {
+    padding: 10px 20px;
+    border-radius: 8px; /* Match your Figma border radius */
+    font-weight: 600;   /* Match your Figma font weight */
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Primary Button (e.g., Blue for Booking) */
+.btn-primary {
+    background-color: var(--primary) ;
+    color: var(--white);
+}
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* Secondary Button (e.g., Gray for Cancel) */
+.btn-secondary {
+    background-color: #e0e0e0; /* Replace with your Figma Secondary Color */
+    color: #333;
+}

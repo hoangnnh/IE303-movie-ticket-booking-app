@@ -1,0 +1,45 @@
+/* frontend/src/index.css */
+
+:root {
+  /* Brand Colors */
+  --primary: #1DE782;
+  --primary-weak: #BDF0C1;
+  --stroke: #DDDEDF;
+  --white: #FFFFFF;
+  --unnamed-gray: #D9D9D9;
+
+  /* Text Colors */
+  --text-primary: #101012;
+  --text-secondary: #5A5A5D;
+  --text-tertiary: #BEBEBF;
+
+  /* Button Colors */
+  --btn-primary: var(--primary);
+  --btn-hover: #17C769;
+  --btn-inactive: #A1D9BE;
+  --btn-disabled: #D5E5F0;
+
+  /* Background */
+  background-image: url('./assets/main-bg.svg');
+  background-size: cover;       /* Forces the image to cover the entire screen */
+  background-position: center;  /* Keeps the image perfectly centered */
+  background-repeat: no-repeat; /* Prevents the image from tiling like a mosaic */
+  background-attachment: fixed; /* Keeps the background still while the user scrolls down the page */
+  
+  /* Fallback color just in case the image takes a second to load */
+  background-color: var(--white);
+
+  /* Global Settings */
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  color: var(--text-primary);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+* {
+  box-sizing: inherit;
+}
